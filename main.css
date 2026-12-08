@@ -1,0 +1,42 @@
+h1{
+text-align: center;
+background-color: rgb(129, 117, 117);
+}
+body{
+    background-color: rgb(226, 137, 208);
+}
+.container{
+    
+    text-align: center;
+}
+.imagens{
+    
+}
+img:first-of-type{
+    float: left;
+    margin-top: -200px;
+}
+body{
+    position: relative;
+}
+.imagens{
+    position: absolute;
+    top: 400px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-sizing: border-box;
+
+}
+
+
+
+
+.imagens img{
+    mix-blend-mode: multiply;
+    background: transparent;
+    width: 170;
+    height: 170;
+}
